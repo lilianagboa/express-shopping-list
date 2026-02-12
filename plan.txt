@@ -1,0 +1,17 @@
+make a json API application to store a shopping list 
+*USE EXPRESS ROUTER* 
+
+use an array to store items in shopping list 
+items in an array should look like : 
+{
+  name: "popsicle",
+  price: 1.45
+}
+items in array will be cleared each time the server restarts 
+
+include the following routes: 
+1. GET/items - render a list of shopping items 
+2. POST/items - accept JSON data and add it to the shopping list 
+3. GET/items/:name - display a single item's name and price 
+4. PATCH/items/:name - modify a single name's item and/or price 
+5. DELETE/items/:name - allows deletion of a specific item from the array 
